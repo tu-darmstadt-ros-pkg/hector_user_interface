@@ -1,24 +1,23 @@
-<?xml version="1.0"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>hector_user_interface_launch</name>
   <version>0.0.0</version>
   <description>The hector_user_interface_launch package</description>
-
   <maintainer email="fabian@sim.tu-darmstadt.de">Stefan Fabian</maintainer>
-
   <license>GPLv3</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
-  <exec_depend>tuda_workspace_scripts</exec_depend>
-
+  <exec_depend>cloudini_ros</exec_depend>
   <exec_depend>connection_manager</exec_depend>
   <exec_depend>hector_gamepad_manager</exec_depend>
   <exec_depend>hector_rviz_plugins</exec_depend>
   <exec_depend>hector_user_interface</exec_depend>
   <exec_depend>joy</exec_depend>
+  <exec_depend>map_bag_rviz_plugin</exec_depend>
   <exec_depend>rviz2</exec_depend>
+  <exec_depend>tuda_workspace_scripts</exec_depend>
 
   <!-- The export tag contains other, unspecified, tags -->
   <export>

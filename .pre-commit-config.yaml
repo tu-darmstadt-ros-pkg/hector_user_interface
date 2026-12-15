@@ -28,6 +28,12 @@ repos:
         files: \.(cpp|cc|hpp|h)$
         pass_filenames: false
 
+  - repo: https://github.com/Joschi3/package_xml_validation.git
+    rev: v1.9.0
+    hooks:
+      - id: format-package-xml
+        name: Validate and Format package.xml
+
   - repo: local
     hooks:
       - id: qmlformat
