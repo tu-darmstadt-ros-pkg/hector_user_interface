@@ -24,6 +24,7 @@
 
   <exec_depend>hector_gamepad_manager_msgs</exec_depend>
   <exec_depend>hector_internal_qml_controls</exec_depend>
+  <exec_depend>hector_perception_msgs</exec_depend>
   <exec_depend>hector_qml_controls</exec_depend>
   <exec_depend>hector_user_interface_msgs</exec_depend>
   <exec_depend>hector_user_interface_resources</exec_depend>
